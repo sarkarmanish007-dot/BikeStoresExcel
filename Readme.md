@@ -226,8 +226,3 @@ Feel free to reach out if you have any questions, suggestions, or would like to 
 * 📱 **Phone:** +91 9660342182
 * 💼 **LinkedIn:** [linkedin.com/in/manish-sarkar-896a7726a](linkedin.com/in/manish-sarkar-896a7726a)
 
----
-
-## 📜 License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). You are free to use, modify, and share this project for academic, learning, or analytical portfolio purposes.
